@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080e35">
+  <meta name="description" content="FSchool Quy Nhơn · FAnRoC 2026–2027 – Cyan Flames – Thanh Hỏa. Đăng ký Drone Soccer THPT FPT Quy Nhơn và Robotics THCS ngoài hệ thống FPT.">
+  <title>FAnRoC 2026–2027 | FSchool Quy Nhơn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar" id="top">
+      <div class="topbar-inner wrap">
+        <a class="brand" href="#top" aria-label="FAnRoC – Trang chủ">
+          <img src="https://fanroc.vn/img/fanroc_logo.webp" alt="FAnRoC">
+          <span class="brand-divider"></span>
+          <img class="fpt-logo" src="https://fanroc.vn/img/hero_sublogo.webp" alt="FPT Schools">
+        </a>
+        <nav class="desktop-nav" aria-label="Điều hướng">
+          <a href="#gioi-thieu">Giới thiệu</a><a href="#robotics"><i class="dot cyan"></i> Robotics</a><a href="#drone"><i class="dot orange"></i> Drone Soccer</a><a href="#lo-trinh">Lộ trình</a><a href="#giai-thuong">Giải thưởng</a><a href="#diem-thi">Điểm thi</a><a href="#tai-lieu">Thể lệ</a><a href="#hoi-dap">Hỏi đáp</a>
+        </nav>
+        <a class="btn btn-orange header-cta" href="#dang-ky">Đăng ký dự thi</a>
+        <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="mobile-nav" aria-label="Điều hướng di động">
+        <a href="#gioi-thieu">Giới thiệu</a><a href="#robotics">Robotics</a><a href="#drone">Drone Soccer</a><a href="#lo-trinh">Lộ trình</a><a href="#giai-thuong">Giải thưởng</a><a href="#diem-thi">Điểm thi</a><a href="#tai-lieu">Thể lệ</a><a href="#hoi-dap">Hỏi đáp</a><a href="#dang-ky">Đăng ký</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <img class="hero-bg" src="https://fanroc.vn/img/kv_bg_clean.webp" alt="">
+          <img class="hero-bluefire" src="https://fanroc.vn/img/kv_bluefire.webp" alt="">
+          <img class="hero-mascot" src="https://fanroc.vn/img/kv_ant.webp" alt="">
+          <img class="hero-fire" src="https://fanroc.vn/img/kv_fire.webp" alt="">
+        </div>
+        <div class="stars" aria-hidden="true"></div>
+        <div class="wrap hero-content">
+          <div class="hero-copy">
+            <div class="season-label"><strong>MÙA 2</strong><span>FSCHOOL QUY NHƠN · Năm học 2026–2027</span></div>
+            <h1 id="hero-title"><img class="hero-logo" src="https://fanroc.vn/img/fanroc_logo.webp" alt="FAnRoC – AI & Robotics Challenge 2026–2027"></h1>
+            <div class="hero-theme"><img src="https://fanroc.vn/img/thanhhoa_logo.webp" alt="Thanh Hỏa"><div><h2>CYAN FLAMES</h2><p>Khơi nguồn sáng tạo<br>Hồi sinh đại ngàn</p><div class="pills"><span>ROBOTICS</span><span>DRONE SOCCER</span></div></div></div>
+            <div class="hero-actions"><a class="btn btn-orange btn-large" href="#dang-ky">Đăng ký dự thi tại FSchool Quy Nhơn</a><a class="btn btn-ghost btn-large" href="#tim-kiem">Tìm bảng thi phù hợp</a></div>
+            <div class="countdown-wrap"><div class="countdown-label"><small>Hạn tiếp nhận tại FSchool Quy Nhơn · giờ Việt Nam</small><strong id="deadline-label">23:59 ngày 25/12/2026</strong></div><div class="countdown" role="timer" aria-label="Đếm ngược đến hạn tiếp nhận tại FSchool Quy Nhơn ngày 25 tháng 12 năm 2026, 23 giờ 59 phút giờ Việt Nam"><div><strong id="days">00</strong><small>NGÀY</small></div><em>:</em><div><strong id="hours">00</strong><small>GIỜ</small></div><em>:</em><div><strong id="minutes">00</strong><small>PHÚT</small></div><em>:</em><div><strong id="seconds">00</strong><small>GIÂY</small></div></div></div>
+            <p class="local-deadline-note">Đây là hạn tiếp nhận tại cơ sở, riêng với lịch chung của Ban tổ chức toàn quốc.</p>
+            <p class="final-location"><span aria-hidden="true">♧</span> Chung kết toàn quốc dự kiến 26–27/03/2027<br><span>FPT School Bắc Giang</span></p>
+          </div>
+        </div>
+        <div class="wrap finder-wrap" id="tim-kiem">
+          <div class="finder-panel glass">
+            <h2>TÌM BẢNG ĐẤU PHÙ HỢP VỚI BẠN</h2>
+            <div class="finder-grid">
+              <fieldset class="grade-choices"><legend class="sr-only">Cấp học</legend><label class="choice"><input type="radio" name="grade" value="primary"><span class="choice-icon">✎</span><span><b>Tiểu học</b><small>Lớp 3 – 5</small></span><span class="radio-mark"></span></label><label class="choice"><input type="radio" name="grade" value="secondary" checked><span class="choice-icon">⌂</span><span><b>THCS</b><small>Lớp 6 – 9</small></span><span class="radio-mark"></span></label><label class="choice"><input type="radio" name="grade" value="high"><span class="choice-icon">♙</span><span><b>THPT</b><small>Lớp 10 – 12</small></span><span class="radio-mark"></span></label></fieldset>
+              <fieldset class="school-choice"><legend>ĐANG HỌC TẠI</legend><label><input type="radio" name="school" value="fpt"><span>FPT Schools</span></label><label><input type="radio" name="school" value="other" checked><span>Trường khác</span></label></fieldset>
+              <button class="btn btn-blue find-button" type="button" id="find-contest">⌕ &nbsp; Tìm kiếm</button>
+            </div>
+            <div id="finder-results" class="finder-results" aria-live="polite" hidden></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="gioi-thieu">
+        <div class="wrap about-grid">
+          <div class="photo-panel">
+            <img id="about-photo" src="https://fanroc.vn/img/about_1.webp" alt="Học sinh thi lập trình tại FAnRoC">
+            <div class="photo-controls"><span id="photo-counter">01 / 09</span><div><button type="button" id="photo-prev" aria-label="Ảnh trước">‹</button><button type="button" id="photo-next" aria-label="Ảnh sau">›</button></div></div>
+            <span class="photo-caption">Mùa 2 &nbsp;·&nbsp; 3 cấp học · 2 bảng thi</span>
+          </div>
+          <div class="about-copy"><span class="eyebrow">Giới thiệu cuộc thi</span><h2 class="section-title">FPT SCHOOLS<br><span>AI & ROBOTICS<br>CHALLENGE</span><br>2026–2027</h2><p>FPT Schools AI & Robotics Challenge là sân chơi STEM kiến tạo qua thực hành AI, Robotics & Drone cho học sinh phổ thông do Hệ thống phổ thông FPT kiến tạo. Mùa 2 mở rộng sang ba cấp học, bổ sung bảng Drone Soccer bên cạnh Robotics và lần đầu trao giải Vibe Coding cho cách học sinh làm việc cùng AI.</p><blockquote>“Mỗi robot được chế tạo, mỗi chuyến bay được lập trình là một lời cam kết: công nghệ sinh ra để gìn giữ.”</blockquote><p>Với chủ đề <b>“Cyan Flames – Thanh Hỏa”</b> cùng thông điệp <b>“Khơi nguồn sáng tạo, hồi sinh đại ngàn”</b>, những thử thách được thiết kế nhằm tăng cường trải nghiệm thực hành và khuyến khích sáng tạo.</p></div>
+        </div>
+        <div class="wrap stat-grid"><div><strong>02</strong><span>Bảng thi<br><small>Robotics & Drone Soccer</small></span></div><div><strong>03</strong><span>Cấp học<br><small>Tiểu học · THCS · THPT</small></span></div><div><strong>02</strong><span>Hạng mục<br><small>Mở rộng & Nội bộ</small></span></div><div><strong>20</strong><span>Điểm thi<br><small>Vòng cơ sở</small></span></div></div>
+      </section>
+
+      <section class="section contests-section" id="bang-thi"><div class="wrap"><div class="section-heading centered"><span class="eyebrow badge-blue">Bảng thi</span><h2 class="section-title">KHƠI NGUỒN <span>SÁNG TẠO,</span><br>HỒI SINH <span>ĐẠI NGÀN</span></h2></div><div class="contest-grid">
+        <article class="contest-card robotics-card" id="robotics"><div class="contest-top"><span>BẢNG THI · THCS</span><h3>ROBOTICS</h3><img src="https://fanroc.vn/img/char_robo.webp" alt="Linh vật FAnRoC điều khiển robot bánh xích"></div><div class="contest-bottom"><p>Thiết kế, chế tạo và lập trình robot thực hiện nhiệm vụ theo chủ đề, kèm Hồ sơ kĩ thuật (Engineering Notebook).</p><div class="tag-row"><span>Lớp 6–9</span><span>Mở rộng & Nội bộ</span><span>3–4 HS/đội</span></div><button type="button" class="btn btn-blue contest-detail" data-contest="Robotics">Xem chi tiết</button></div></article>
+        <article class="contest-card drone-card" id="drone"><div class="contest-top"><span>BẢNG THI · 3 CẤP HỌC</span><h3>DRONE<br>SOCCER</h3><img src="https://fanroc.vn/img/char_drone.webp" alt="Linh vật FAnRoC sút bóng cùng drone"></div><div class="contest-bottom"><p>Với bảng Drone Soccer, học sinh được hóa thân thành các phi công nhí, rèn kỹ năng điều khiển trên môi trường mô phỏng và cả thiết bị thực tế.</p><div class="tag-row"><span>Lớp 3–12</span><span>Mở rộng & Nội bộ</span><span>3–4 HS/đội</span></div><button type="button" class="btn btn-orange contest-detail" data-contest="Drone Soccer">Xem chi tiết</button></div></article>
+      </div></div></section>
+
+      <section class="section roadmap-section" id="lo-trinh"><div class="wrap"><div class="section-heading centered"><span class="eyebrow">Lộ trình mùa giải</span><h2 class="section-title">4 CHẶNG TỪ ĐĂNG KÝ ĐẾN<br><span>CHUNG KẾT</span></h2></div><div class="roadmap-tabs" role="tablist" aria-label="Các chặng thi"><button class="road-tab active" role="tab" aria-selected="true" data-stage="0"><small>ĐANG DIỄN RA</small><strong>01</strong><span>Đăng ký & đào tạo</span><em>13/11 – 20/12/2026</em></button><button class="road-tab" role="tab" aria-selected="false" data-stage="1"><strong>02</strong><span>Vòng thi cơ sở</span><em>12/2026 – 28/02/2027</em></button><button class="road-tab" role="tab" aria-selected="false" data-stage="2"><strong>03</strong><span>Chuẩn bị chung kết</span><em>03/03 – 25/03/2027</em></button><button class="road-tab" role="tab" aria-selected="false" data-stage="3"><strong>04</strong><span>Chung kết toàn quốc</span><em>Dự kiến 26–27/03/2027</em></button></div><div class="roadmap-detail glass"><div><span id="stage-kicker" class="eyebrow">CHẶNG 01 / 04</span><h3 id="stage-title">ĐĂNG KÝ & ĐÀO TẠO</h3><p id="stage-date">13/11 – 20/12/2026</p><ol id="stage-items"><li>Phát động, mở cổng đăng ký 13/11</li><li>FSchool Quy Nhơn tiếp nhận đến 23:59 ngày 25/12/2026 (giờ Việt Nam)</li><li>Đào tạo trực tuyến đợt 1 từ 10/12</li></ol></div><div class="stage-side"><span class="stage-orbit" aria-hidden="true">✦</span><span id="stage-status" class="status-pill">Đang diễn ra</span><div class="stage-buttons"><button type="button" id="stage-prev" disabled>Chặng trước</button><button type="button" id="stage-next">Chặng sau</button></div></div></div></div></section>
+
+      <section class="section prize-section" id="giai-thuong"><img class="prize-ambient" src="https://fanroc.vn/img/prize_bg.webp" alt=""><div class="wrap prize-inner"><div class="section-heading centered"><span class="eyebrow">Giải thưởng vòng chung kết toàn quốc</span><h2 class="section-title">CƠ CẤU<br><span>GIẢI THƯỞNG</span></h2><p>Vòng Chung kết toàn quốc dự kiến 26–27/03/2027</p></div><div class="tab-switch" role="tablist" aria-label="Chọn bảng thi"><button class="active" role="tab" aria-selected="true" data-prize="robotics">Robotics · THCS</button><button role="tab" aria-selected="false" data-prize="drone">Drone Soccer · Lớp 3–12</button></div><div class="award-box glass"><h3>CHUNG KẾT TOÀN QUỐC</h3><div class="table-scroll"><table><thead><tr><th>GIẢI</th><th>SỐ GIẢI</th><th>TIỀN THƯỞNG / GIẢI</th><th>HỌC BỔNG · MỞ RỘNG</th><th>HỌC BỔNG · NỘI BỘ</th></tr></thead><tbody id="prize-rows"></tbody></table></div><div class="sub-awards-heading"><h4>GIẢI PHỤ · 5 HẠNG MỤC</h4><p>Mỗi giải trị giá 3.000.000đ</p></div><div class="bonus-grid"><div><span>2 giải</span><strong>Giải Vibe Coding</strong><small>Làm việc cùng AI hiệu quả và trung thực.</small></div><div><span>2 giải</span><strong>Tài liệu kỹ thuật</strong><small>Engineering Document Award</small></div><div><span>2 giải</span><strong>Thiết kế kỹ thuật</strong><small>Engineering Design Award</small></div><div><span>2 giải</span><strong>Sáng tạo kỹ thuật</strong><small>Engineering Innovation Award</small></div><div><span>2 giải</span><strong>Chuyên nghiệp tử tế</strong><small>Gracious Professional Award</small></div></div><p class="prize-note">Học bổng tính theo % học phí FPT Schools, không quy đổi thành tiền mặt.</p></div></div></section>
+
+      <section class="section locations-section" id="diem-thi"><div class="wrap"><div class="section-heading centered"><span class="eyebrow">Điểm thi vòng cơ sở</span><h2 class="section-title">20 ĐIỂM THI <span>TRÊN TOÀN QUỐC</span></h2></div><div class="locations-grid"><div class="map-illustration glass"><div class="map-label">VIỆT NAM</div><svg viewBox="0 0 310 500" aria-label="Hình minh họa các miền Việt Nam" role="img"><defs><linearGradient id="mapG" x1="0" x2="1"><stop offset="0" stop-color="#0b8fd3"/><stop offset="1" stop-color="#62eafa"/></linearGradient></defs><path d="M130 27 164 44 177 68 155 90 185 113 175 143 203 164 190 188 206 219 188 241 185 275 205 308 200 346 220 367 251 385 239 409 218 419 208 446 182 468 135 479 114 449 137 426 126 405 149 379 143 350 122 328 132 300 115 268 125 237 107 207 116 176 90 160 99 131 78 114 83 84 105 67 101 43Z" fill="url(#mapG)" opacity=".83" stroke="#a8f8ff" stroke-width="3"/><circle cx="135" cy="92" r="8" class="map-pin"/><circle cx="172" cy="264" r="8" class="map-pin"/><circle cx="205" cy="405" r="8" class="map-pin"/></svg><p>Điểm thi vòng cơ sở<br><strong>FPT School Bắc Giang · đăng cai Chung kết</strong></p><span class="map-note">Hình minh họa theo vùng, không phải bản đồ địa lý chính xác</span></div><div class="campus-panel"><div class="region-tabs" role="tablist" aria-label="Chọn miền"><button class="active" data-region="north" role="tab" aria-selected="true">Miền Bắc <small>08</small></button><button data-region="central" role="tab" aria-selected="false">Miền Trung <small>07</small></button><button data-region="south" role="tab" aria-selected="false">Miền Nam <small>05</small></button></div><div id="campus-list" class="campus-list"></div><p class="campus-hint">Danh sách điểm thi được hiển thị theo thông tin trên trang tham khảo.</p></div></div></div></section>
+
+      <section class="section resources-section" id="tai-lieu"><div class="wrap"><div class="section-heading centered"><span class="eyebrow">Thể lệ và tài liệu</span><h2 class="section-title">THÔNG TIN <span>THI ĐẤU</span></h2><p>Tham khảo thể lệ và cập nhật toàn quốc tại trang chính thức. Nếu cần xác nhận luật thi đấu từng bảng, liên hệ giáo viên phụ trách trước khi nộp hồ sơ.</p></div><div class="resource-links"><a class="btn btn-blue" href="https://fanroc.vn/" target="_blank" rel="noopener noreferrer">Website và thể lệ FAnRoC chính thức</a><a class="btn btn-ghost" href="https://fanroc.vn/mau/MAU-DANG-KY-FANROC-2026-2027.xlsx" target="_blank" rel="noopener noreferrer">Mẫu đăng ký đội thi (Excel)</a></div></div></section>
+
+      <section class="section registration-section" id="dang-ky">
+        <div class="wrap">
+          <div class="section-heading centered">
+            <span class="eyebrow">FSCHOOL QUY NHƠN · FAnRoC 2026–2027</span>
+            <h2 class="section-title">HAI HẠNG MỤC<br><span>MỘT CỔNG ĐĂNG KÝ</span></h2>
+            <p class="registration-intro">Chọn đúng hạng mục theo trường và khối lớp. Hạn tiếp nhận tại FSchool Quy Nhơn: <strong>23:59 ngày 25/12/2026 (giờ Việt Nam)</strong>. Lộ trình trên fanroc.vn hiện ghi chặng đăng ký và đào tạo 13/11–20/12/2026; hồ sơ tiếp nhận tại cơ sở sau mốc này cần được xác nhận theo hướng dẫn của Ban tổ chức toàn quốc.</p>
+          </div>
+          <div class="registration-grid">
+            <article class="registration-card">
+              <span class="reg-index">01 · FPT CATEGORY</span>
+              <h3>DRONE SOCCER · NỘI BỘ</h3>
+              <p>Dành cho học sinh Trường THPT FPT Quy Nhơn, khối 10, 11, 12. Đăng ký qua Google Form hiện có của trường.</p>
+              <ol>
+                <li>Thành lập đội 3–4 học sinh cùng trường, cùng cấp</li>
+                <li>Chuẩn bị thông tin thành viên và mentor</li>
+                <li>Gửi biểu mẫu trước hạn tiếp nhận tại cơ sở</li>
+              </ol>
+              <div class="reg-footer">
+                <span>Học sinh THPT FPT Quy Nhơn · lớp 10–12</span>
+                <a class="btn btn-orange" href="https://docs.google.com/forms/d/e/1FAIpQLSepeHkZHfPcRnkze-_TQIvxlSqAD59bzCnzo1StPUApEyLtUA/viewform" target="_blank" rel="noopener noreferrer" aria-label="Mở Google Form Drone Soccer dành cho THPT FPT Quy Nhơn">Đăng ký Drone Soccer</a>
+              </div>
+            </article>
+            <article class="registration-card">
+              <span class="reg-index">02 · OPEN CATEGORY</span>
+              <h3>ROBOTICS · MỞ RỘNG</h3>
+              <p>Dành cho học sinh các trường THCS ngoài hệ thống FPT Schools, khối 6, 7, 8, 9.</p>
+              <ol>
+                <li>Thành lập đội 3–4 học sinh cùng trường hoặc phân hiệu</li>
+                <li>Mỗi trường hoặc phân hiệu tối đa 5 đội Robotics tại mỗi điểm thi theo thông tin BTC</li>
+                <li>Điền Google Form Robotics dành riêng cho hạng mục Mở rộng</li>
+              </ol>
+              <div class="reg-footer">
+                <span>Học sinh THCS trường ngoài FPT · lớp 6–9</span>
+                <a class="btn btn-blue" href="https://docs.google.com/forms/d/e/1FAIpQLSeYFn0A6K0x8Ohqh8ymTC7A11fU1NpwOsHHf5GVM6kK8OP1RQ/viewform" target="_blank" rel="noopener noreferrer" aria-label="Mở Google Form Robotics dành cho THCS ngoài FPT Schools">Đăng ký Robotics</a>
+              </div>
+            </article>
+          </div>
+          <div class="rules-box glass"><h3>4 NGUYÊN TẮC LẬP ĐỘI</h3><p>Áp dụng cho cả hai bảng thi theo thông tin Ban tổ chức.</p><div class="rules-grid"><div><strong>01</strong><h4>Cùng trường, cùng cấp</h4><p>Thành viên học cùng trường hoặc phân hiệu, cùng cấp học; không thi vượt cấp.</p></div><div><strong>02</strong><h4>Một học sinh, một bảng</h4><p>Mỗi học sinh chỉ thuộc một đội, một bảng thi.</p></div><div><strong>03</strong><h4>Đội giữ nguyên</h4><p>Thành viên cố định qua các vòng thi.</p></div><div><strong>04</strong><h4>1 mentor/đội</h4><p>Giáo viên hoặc phụ huynh có chuyên môn, không trực tiếp điều khiển thiết bị.</p></div></div></div>
+          <div class="contact-banner">Giáo viên phụ trách: <strong>Hà Hoàng Long · longhh15@fpt.edu.vn</strong><button type="button" id="copy-email">Sao chép email</button></div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="hoi-dap"><div class="wrap"><div class="section-heading centered"><span class="eyebrow">Hỏi đáp</span><h2 class="section-title">CÂU HỎI <span>THƯỜNG GẶP</span></h2></div><div id="faq-list" class="faq-grid"></div></div></section>
+    </main>
+
+    <footer class="footer"><div class="wrap footer-grid"><div><img src="https://fanroc.vn/img/fanroc_logo.webp" alt="FAnRoC" class="footer-logo"><p>FSCHOOL QUY NHƠN · Trường THPT FPT Quy Nhơn. FAnRoC 2026–2027 · Cyan Flames – Thanh Hỏa.</p></div><div><h4>BẢNG THI</h4><a href="#robotics">Robotics</a><a href="#drone">Drone Soccer</a><a href="#tim-kiem">Tìm bảng thi phù hợp</a></div><div><h4>THÔNG TIN</h4><a href="#lo-trinh">Lộ trình</a><a href="#giai-thuong">Giải thưởng</a><a href="#diem-thi">Điểm thi</a><a href="#tai-lieu">Thể lệ và tài liệu</a><a href="#hoi-dap">Hỏi đáp</a></div><div><h4>LIÊN HỆ</h4><a href="mailto:longhh15@fpt.edu.vn">Hà Hoàng Long · longhh15@fpt.edu.vn</a><a href="https://fanroc.vn" target="_blank" rel="noopener noreferrer">Website FAnRoC chính thức</a></div></div><div class="wrap footer-bottom"><span>© 2026 FSchool Quy Nhơn · Trang thông tin đăng ký tại cơ sở</span><span>Chung kết toàn quốc dự kiến 26–27/03/2027 tại FPT School Bắc Giang</span></div></footer>
+  </div>
+  <div class="modal-backdrop" id="detail-modal" hidden><div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="detail-title"><button type="button" class="modal-close" aria-label="Đóng">×</button><span class="eyebrow">Bảng thi</span><h2 id="detail-title">ROBOTICS</h2><p id="detail-content"></p><div class="modal-actions"><a href="#dang-ky" class="btn btn-orange modal-register">Xem cách đăng ký</a><button class="btn btn-ghost modal-close-alt" type="button">Đóng</button></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
