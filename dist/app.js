@@ -13,6 +13,12 @@ $('#photo-next').addEventListener('click',()=>setPhoto(photoIndex+1));
 const localDeadline=new Date('2026-12-25T23:59:00+07:00').getTime();
 function countdown(){const delta=Math.max(0,localDeadline-Date.now());const total=Math.ceil(delta/1000);const n=[Math.floor(total/86400),Math.floor(total%86400/3600),Math.floor(total%3600/60),total%60];['days','hours','minutes','seconds'].forEach((id,i)=>{$(`#${id}`).textContent=String(n[i]).padStart(2,'0')});if(!delta)$('#deadline-label').textContent='Đã hết hạn tiếp nhận tại FSchool Quy Nhơn'}countdown();setInterval(countdown,1000);
 
+$$('input[name="grade"]').forEach(input=>input.addEventListener('change',()=>{
+  $(`input[name="school"][value="${input.value==='high'?'fpt':'other'}"]`).checked=true;
+}));
+$$('input[name="school"]').forEach(input=>input.addEventListener('change',()=>{
+  $(`input[name="grade"][value="${input.value==='fpt'?'high':'secondary'}"]`).checked=true;
+}));
 $('#find-contest').addEventListener('click',()=>{
   const grade=$('input[name="grade"]:checked').value;const school=$('input[name="school"]:checked').value;
   const robotics=grade==='secondary'&&school==='other';const drone=grade==='high'&&school==='fpt';
@@ -67,10 +73,10 @@ function renderCampuses(region){const list=$('#campus-list');if(campuses[region]
 const faqs=[
  ['Đăng ký tại FSchool Quy Nhơn gồm những hạng mục nào?','Học sinh THPT FPT Quy Nhơn lớp 10–12 đăng ký Drone Soccer thuộc FPT Category. Học sinh THCS ngoài hệ thống FPT Schools lớp 6–9 đăng ký Robotics thuộc Open Category. Hai biểu mẫu được đặt trên cùng trang này.'],
  ['Hạn tiếp nhận tại FSchool Quy Nhơn là khi nào?','Đến 23:59 ngày 25/12/2026 theo giờ Việt Nam. Đây là hạn tại cơ sở; lịch thi và thời hạn toàn quốc do Ban tổ chức FAnRoC công bố riêng.'],
- ['Học sinh trường ngoài FPT Schools có được tham gia không?','Có, qua hạng mục Mở rộng: học sinh THCS thi Robotics (tối đa 5 đội mỗi trường/phân hiệu) và học sinh Tiểu học thi Drone Soccer theo số đội do điểm thi cân đối. Mùa này chưa có hạng mục Mở rộng cho THPT hoặc Drone Soccer THCS.'],
+ ['Học sinh trường ngoài FPT Schools có được tham gia không?','Có. Tại cổng FSchool Quy Nhơn, học sinh THCS ngoài hệ thống FPT Schools lớp 6–9 đăng ký Robotics thuộc hạng mục Mở rộng.'],
  ['Học sinh FPT Schools có giới hạn số đội không?','Không. Hạng mục Nội bộ (FPT Category) không giới hạn số đội đăng ký.'],
  ['Học sinh nhiều trường có ghép thành một đội liên kết được không?','Không. Mỗi đội gồm học sinh cùng một trường (hoặc cùng phân hiệu), cùng cấp học.'],
- ['Học sinh THCS FPT Schools đủ điều kiện cả Robotics và Drone Soccer thì sao?','Mỗi học sinh chỉ tham gia một đội và một bảng thi duy nhất trong toàn bộ hành trình FAnRoC.'],
+ ['Học sinh có thể đăng ký cả Robotics và Drone Soccer không?','Không. Mỗi học sinh chỉ tham gia một đội và một bảng thi duy nhất trong toàn bộ hành trình FAnRoC. Tại FSchool Quy Nhơn, hai bảng thi dành cho hai nhóm học sinh khác nhau.'],
  ['Đội vào Chung kết toàn quốc có được thi thêm nội dung khác trong FSchools Open STEM Day không?','Không. Thí sinh tham gia Chung kết toàn quốc chỉ được chọn một cuộc thi, một bảng thi và một hạng mục.'],
  ['Học bổng có quy đổi thành tiền mặt không?','Không. Học bổng tính theo % học phí, có thể được bảo lưu theo phê duyệt và không quy đổi thành tiền mặt.'],
  ['Video giới thiệu đội có bắt buộc không?','Không bắt buộc. Sau đào tạo đợt 1, mỗi đội Robotics có thể nộp video giới thiệu đội và ý tưởng.'],
@@ -85,7 +91,7 @@ $$('.faq-item button').forEach(b=>b.addEventListener('click',()=>{const item=b.c
 const menu=$('.menu-toggle');menu.addEventListener('click',()=>{const on=$('.mobile-nav').classList.toggle('open');menu.setAttribute('aria-expanded',String(on))});$$('.mobile-nav a').forEach(a=>a.addEventListener('click',()=>{$('.mobile-nav').classList.remove('open');menu.setAttribute('aria-expanded','false')}));
 function openModal(id){const el=$(`#${id}`);el.hidden=false;document.body.style.overflow='hidden';$('.modal-close',el).focus()}
 function closeModal(id){$(`#${id}`).hidden=true;if($$('.modal-backdrop:not([hidden])').length===0)document.body.style.overflow=''}
-$$('.contest-detail').forEach(b=>b.addEventListener('click',()=>{const name=b.dataset.contest;$('#detail-title').textContent=name.toUpperCase();$('#detail-content').textContent=name==='Robotics'?'Dành cho học sinh THCS lớp 6–9. Các đội gồm 3–4 học sinh, tự thiết kế, chế tạo và lập trình robot thực hiện nhiệm vụ, đồng thời chuẩn bị Engineering Notebook. Có hai hạng mục Mở rộng và Nội bộ.':'Dành cho học sinh từ lớp 3–12 theo hạng mục phù hợp. Các đội gồm 3–4 học sinh, luyện tập và điều khiển drone trên môi trường mô phỏng và thiết bị thực tế dưới sự giám sát của Ban tổ chức.';openModal('detail-modal')}));
+$$('.contest-detail').forEach(b=>b.addEventListener('click',()=>{const name=b.dataset.contest;$('#detail-title').textContent=name.toUpperCase();$('#detail-content').textContent=name==='Robotics'?'Tại FSchool Quy Nhơn, dành cho học sinh THCS lớp 6–9 ngoài FPT Schools thuộc Open Category. Các đội gồm 3–4 học sinh, tự thiết kế, chế tạo và lập trình robot thực hiện nhiệm vụ, đồng thời chuẩn bị Engineering Notebook.':'Tại FSchool Quy Nhơn, dành cho học sinh THPT FPT Quy Nhơn lớp 10–12 thuộc FPT Category. Các đội gồm 3–4 học sinh, luyện tập và điều khiển drone trên môi trường mô phỏng và thiết bị thực tế dưới sự giám sát của Ban tổ chức.';openModal('detail-modal')}));
 $$('.modal-close').forEach(b=>b.addEventListener('click',()=>closeModal(b.closest('.modal-backdrop').id)));
 $('.modal-close-alt').addEventListener('click',()=>closeModal('detail-modal'));
 $('.modal-register').addEventListener('click',()=>closeModal('detail-modal'));
