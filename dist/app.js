@@ -28,9 +28,9 @@ $('#find-contest').addEventListener('click',()=>{
 });
 
 const stages=[
-  {name:'ĐĂNG KÝ & ĐÀO TẠO',date:'13/11 – 20/12/2026 · lịch toàn quốc',status:'Đang diễn ra',items:['Phát động toàn quốc, mở cổng đăng ký 13/11','FSchool Quy Nhơn tiếp nhận đăng ký đến 23:59 ngày 25/12/2026 (giờ Việt Nam)','Đào tạo trực tuyến đợt 1 từ 10/12 theo lịch Ban tổ chức']},
-  {name:'VÒNG THI CƠ SỞ',date:'12/2026 – 28/02/2027',status:'Sắp diễn ra',items:['Các đội tham gia thi đấu tại điểm thi cơ sở','Thực hiện nhiệm vụ theo thể lệ từng bảng thi','Tổng hợp kết quả và lựa chọn đội vào Chung kết']},
-  {name:'CHUẨN BỊ CHUNG KẾT',date:'03/03 – 25/03/2027',status:'Sắp diễn ra',items:['Công bố danh sách các đội vào Chung kết','Hướng dẫn kỹ thuật, hậu cần và lịch thi đấu','Hoàn thiện hồ sơ và tập luyện trước Chung kết']},
+  {name:'ĐĂNG KÝ THAM GIA',date:'13/11 – 25/12/2026 · hạn tại FSchool Quy Nhơn',status:'Đang diễn ra',items:['Phát động toàn quốc, mở cổng đăng ký 13/11','FSchool Quy Nhơn tiếp nhận đăng ký đến 23:59 ngày 25/12/2026 (giờ Việt Nam)','Đào tạo trực tuyến đợt 1 từ 10/12 theo lịch Ban tổ chức']},
+  {name:'VÒNG THI CƠ SỞ (DỰ KIẾN)',date:'12/2026 – 28/02/2027',status:'Sắp diễn ra',items:['Các đội tham gia thi đấu tại điểm thi cơ sở','Thực hiện nhiệm vụ theo thể lệ từng bảng thi','Tổng hợp kết quả và lựa chọn đội vào Chung kết']},
+  {name:'CHUNG KẾT CƠ SỞ',date:'Dự kiến 03/03 – 25/03/2027',status:'Sắp diễn ra',items:['Các đội vượt qua vòng thi cơ sở tham gia Chung kết cơ sở theo lịch điểm thi','Tổng hợp kết quả và chọn đội đủ điều kiện vào Chung kết toàn quốc','Điểm thi thông báo lịch và hướng dẫn cụ thể cho các đội']},
   {name:'CHUNG KẾT TOÀN QUỐC',date:'Dự kiến 26–27/03/2027',status:'Sắp diễn ra',items:['Các đội tranh tài tại FPT School Bắc Giang','Trình diễn sản phẩm và hoàn thành thử thách','Tổng kết và trao giải toàn quốc']}
 ];
 let stage=0;function renderStage(){const s=stages[stage];$('#stage-kicker').textContent=`CHẶNG ${String(stage+1).padStart(2,'0')} / 04`;$('#stage-title').textContent=s.name;$('#stage-date').textContent=s.date;$('#stage-status').textContent=s.status;$('#stage-items').innerHTML=s.items.map(x=>`<li>${x}</li>`).join('');$('#stage-prev').disabled=stage===0;$('#stage-next').disabled=stage===3;$$('.road-tab').forEach((b,i)=>{b.classList.toggle('active',stage===i);b.setAttribute('aria-selected',stage===i?'true':'false')})}
